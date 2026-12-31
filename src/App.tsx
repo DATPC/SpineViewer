@@ -38,7 +38,7 @@ export default function App() {
       if (filePath) {
         modelPath = `${filePath}.json`
         atlasPath = `${filePath}.atlas.txt`
-        
+
       } else return
 
     const canvas = canvasRef.current
@@ -148,21 +148,22 @@ export default function App() {
 
 
   return (
-    <>
+    <div>
       <div className='container'>
-        <label htmlFor="file">
+        {/* <label htmlFor="file">
           <input id='file'
             type="file" webkitdirectory='true' multiple
             onChange={(event) => {
               setSelectedFiles(Array.from(event.currentTarget.files ?? []))
               setFilelPath('')
             }}
-          /> choose file
-        </label>
+          /> Load from disk
+        </label> */}
         <select name="" id="" onChange={(event) => {
           setFilelPath(event.currentTarget.value)
           setSelectedFiles([])
         }}>
+          <option value="" disabled>choose builtin model</option>
           {modelList.map((path) => (
             <option value={path} key={path}>
               {path}
@@ -204,6 +205,6 @@ export default function App() {
         </select>
       </div>
       <canvas ref={canvasRef} className="player" />
-    </>
+    </div>
   )
 }

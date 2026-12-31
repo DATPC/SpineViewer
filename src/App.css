@@ -1,15 +1,17 @@
 .player {
     display: block;
     width: 100%;
-    height: 100dvh;
+    height: 100vh;
     margin: 0;
     box-sizing: border-box;
 }
 
 .container {
     z-index: 1;
-    margin: 10px;
-    display: flex;
+    position: absolute;
+    display: grid;
+    width: 200px;
+    height: 50px;
     gap: 10px;
     flex-direction: row;
     top: 20px;
