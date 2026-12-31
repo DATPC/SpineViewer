@@ -1,0 +1,13 @@
+
+guitar.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1st_anniversary
+  rotate: false
+  xy: 2, 2
+  size: 503, 196
+  orig: 503, 196
+  offset: 0, 0
+  index: -1

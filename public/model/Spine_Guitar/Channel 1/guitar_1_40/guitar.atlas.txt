@@ -1,0 +1,13 @@
+
+guitar.png
+size: 532,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guitar_35
+  rotate: false
+  xy: 4, 4
+  size: 524, 196
+  orig: 526, 198
+  offset: 1, 1
+  index: -1

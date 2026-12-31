@@ -1,0 +1,27 @@
+
+guitar.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Forever memories_guitar_body
+  rotate: false
+  xy: 2, 2
+  size: 266, 241
+  orig: 266, 241
+  offset: 0, 0
+  index: -1
+Forever memories_guitar_neck
+  rotate: false
+  xy: 2, 245
+  size: 340, 173
+  orig: 340, 173
+  offset: 0, 0
+  index: -1
+Forever memories_guitar_strap
+  rotate: false
+  xy: 270, 76
+  size: 70, 167
+  orig: 70, 167
+  offset: 0, 0
+  index: -1

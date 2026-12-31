@@ -1,0 +1,782 @@
+
+cha.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm_right
+  rotate: true
+  xy: 59, 824
+  size: 49, 165
+  orig: 49, 166
+  offset: 0, 1
+  index: -1
+backhair_left
+  rotate: true
+  xy: 398, 298
+  size: 175, 222
+  orig: 175, 222
+  offset: 0, 0
+  index: -1
+backhair_right
+  rotate: true
+  xy: 358, 504
+  size: 118, 193
+  orig: 118, 193
+  offset: 0, 0
+  index: -1
+backpants_left
+  rotate: false
+  xy: 2, 666
+  size: 99, 97
+  orig: 99, 97
+  offset: 0, 0
+  index: -1
+backpants_rihgt
+  rotate: true
+  xy: 116, 757
+  size: 65, 84
+  orig: 65, 84
+  offset: 0, 0
+  index: -1
+body_bot
+  rotate: true
+  xy: 200, 334
+  size: 168, 196
+  orig: 168, 196
+  offset: 0, 0
+  index: -1
+body_neck
+  rotate: true
+  xy: 612, 797
+  size: 54, 64
+  orig: 54, 64
+  offset: 0, 0
+  index: -1
+brow_left
+  rotate: false
+  xy: 109, 916
+  size: 32, 6
+  orig: 32, 6
+  offset: 0, 0
+  index: -1
+brow_right
+  rotate: false
+  xy: 190, 914
+  size: 25, 8
+  orig: 25, 8
+  offset: 0, 0
+  index: -1
+close_eye_left
+  rotate: false
+  xy: 246, 913
+  size: 36, 9
+  orig: 36, 9
+  offset: 0, 0
+  index: -1
+close_eye_right
+  rotate: false
+  xy: 217, 914
+  size: 27, 8
+  orig: 27, 8
+  offset: 0, 0
+  index: -1
+ear
+  rotate: true
+  xy: 676, 897
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+elbow_right
+  rotate: false
+  xy: 267, 872
+  size: 108, 38
+  orig: 108, 38
+  offset: 0, 0
+  index: -1
+elbow_right02
+  rotate: false
+  xy: 44, 879
+  size: 64, 35
+  orig: 64, 35
+  offset: 0, 0
+  index: -1
+eye_left
+  rotate: true
+  xy: 562, 902
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+eye_right
+  rotate: true
+  xy: 442, 905
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+eye_shadow
+  rotate: false
+  xy: 346, 912
+  size: 45, 10
+  orig: 46, 11
+  offset: 1, 0
+  index: -1
+eyebrow_down_left
+  rotate: false
+  xy: 143, 916
+  size: 20, 6
+  orig: 20, 6
+  offset: 0, 0
+  index: -1
+eyebrow_down_right
+  rotate: false
+  xy: 165, 916
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1
+eyebrow_up_left
+  rotate: false
+  xy: 465, 904
+  size: 41, 18
+  orig: 41, 19
+  offset: 0, 0
+  index: -1
+eyebrow_up_right
+  rotate: false
+  xy: 414, 906
+  size: 26, 16
+  orig: 27, 16
+  offset: 1, 0
+  index: -1
+face
+  rotate: true
+  xy: 685, 457
+  size: 142, 154
+  orig: 144, 154
+  offset: 0, 0
+  index: -1
+face_shadow
+  rotate: false
+  xy: 313, 733
+  size: 97, 73
+  orig: 97, 73
+  offset: 0, 0
+  index: -1
+fronthair_left
+  rotate: true
+  xy: 377, 862
+  size: 40, 103
+  orig: 40, 103
+  offset: 0, 0
+  index: -1
+fronthair_main
+  rotate: true
+  xy: 358, 808
+  size: 52, 104
+  orig: 53, 105
+  offset: 0, 1
+  index: -1
+fronthair_right
+  rotate: true
+  xy: 2, 556
+  size: 105, 108
+  orig: 106, 108
+  offset: 0, 0
+  index: -1
+hand_right
+  rotate: false
+  xy: 464, 806
+  size: 76, 52
+  orig: 76, 53
+  offset: 0, 0
+  index: -1
+hand_right_02
+  rotate: false
+  xy: 226, 820
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1
+hand_right_03
+  rotate: true
+  xy: 955, 837
+  size: 49, 51
+  orig: 49, 51
+  offset: 0, 0
+  index: -1
+hand_right_04
+  rotate: false
+  xy: 792, 843
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+hand_right_05
+  rotate: true
+  xy: 562, 858
+  size: 42, 55
+  orig: 42, 55
+  offset: 0, 0
+  index: -1
+hand_right_06
+  rotate: true
+  xy: 300, 818
+  size: 52, 56
+  orig: 52, 56
+  offset: 0, 0
+  index: -1
+hand_right_07
+  rotate: false
+  xy: 619, 853
+  size: 62, 42
+  orig: 62, 42
+  offset: 0, 0
+  index: -1
+hand_right_08
+  rotate: true
+  xy: 735, 849
+  size: 45, 55
+  orig: 45, 55
+  offset: 0, 0
+  index: -1
+happy_eye
+  rotate: false
+  xy: 284, 913
+  size: 35, 9
+  orig: 35, 10
+  offset: 0, 1
+  index: -1
+happy_eye2
+  rotate: false
+  xy: 321, 913
+  size: 23, 9
+  orig: 23, 9
+  offset: 0, 0
+  index: -1
+happy_mouse
+  rotate: false
+  xy: 393, 912
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+happy_mouse2
+  rotate: false
+  xy: 60, 917
+  size: 23, 5
+  orig: 23, 5
+  offset: 0, 0
+  index: -1
+happy_mouse2-1
+  rotate: false
+  xy: 85, 917
+  size: 22, 5
+  orig: 23, 5
+  offset: 1, 0
+  index: -1
+happy_mouse3
+  rotate: false
+  xy: 2, 918
+  size: 19, 4
+  orig: 19, 4
+  offset: 0, 0
+  index: -1
+lefthair_back
+  rotate: true
+  xy: 553, 475
+  size: 128, 130
+  orig: 128, 130
+  offset: 0, 0
+  index: -1
+lefthair_front
+  rotate: true
+  xy: 634, 707
+  size: 84, 127
+  orig: 84, 127
+  offset: 0, 0
+  index: -1
+lefthair_up
+  rotate: true
+  xy: 768, 784
+  size: 53, 129
+  orig: 58, 129
+  offset: 3, 0
+  index: -1
+mainhair
+  rotate: false
+  xy: 233, 509
+  size: 123, 123
+  orig: 123, 123
+  offset: 0, 0
+  index: -1
+mouse
+  rotate: false
+  xy: 23, 918
+  size: 13, 4
+  orig: 13, 4
+  offset: 0, 0
+  index: -1
+nose
+  rotate: false
+  xy: 181, 916
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+redcathood_bag
+  rotate: true
+  xy: 412, 727
+  size: 77, 83
+  orig: 77, 83
+  offset: 0, 0
+  index: -1
+redcathood_bag_acc_f2
+  rotate: true
+  xy: 795, 891
+  size: 31, 88
+  orig: 31, 88
+  offset: 0, 0
+  index: -1
+redcathood_bag_acc_f3
+  rotate: false
+  xy: 841, 414
+  size: 181, 185
+  orig: 181, 185
+  offset: 0, 0
+  index: -1
+redcathood_body
+  rotate: true
+  xy: 2, 398
+  size: 156, 196
+  orig: 156, 196
+  offset: 0, 0
+  index: -1
+redcathood_body_d1
+  rotate: false
+  xy: 622, 224
+  size: 336, 188
+  orig: 336, 188
+  offset: 0, 0
+  index: -1
+redcathood_body_d1_b
+  rotate: false
+  xy: 642, 898
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+redcathood_body_d2
+  rotate: false
+  xy: 112, 556
+  size: 119, 105
+  orig: 119, 128
+  offset: 0, 0
+  index: -1
+redcathood_body_d2_b
+  rotate: false
+  xy: 508, 904
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+redcathood_body_d3
+  rotate: false
+  xy: 763, 700
+  size: 218, 76
+  orig: 218, 76
+  offset: 0, 0
+  index: -1
+redcathood_body_t
+  rotate: false
+  xy: 497, 716
+  size: 135, 79
+  orig: 135, 79
+  offset: 0, 0
+  index: -1
+redcathood_cape_b1
+  rotate: false
+  xy: 259, 2
+  size: 296, 294
+  orig: 296, 294
+  offset: 0, 0
+  index: -1
+redcathood_cape_b2
+  rotate: true
+  xy: 2, 126
+  size: 206, 255
+  orig: 206, 255
+  offset: 0, 0
+  index: -1
+redcathood_cape_fur_b
+  rotate: false
+  xy: 885, 889
+  size: 68, 33
+  orig: 68, 33
+  offset: 0, 0
+  index: -1
+redcathood_cape_fur_r
+  rotate: true
+  xy: 955, 888
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+redcathood_cape_r
+  rotate: true
+  xy: 899, 778
+  size: 57, 62
+  orig: 57, 62
+  offset: 0, 0
+  index: -1
+redcathood_cape_r_b
+  rotate: true
+  xy: 482, 860
+  size: 41, 78
+  orig: 41, 78
+  offset: 0, 0
+  index: -1
+redcathood_elbow_r_ac_b
+  rotate: true
+  xy: 530, 903
+  size: 19, 30
+  orig: 19, 30
+  offset: 0, 0
+  index: -1
+redcathood_elbow_r_ac_f
+  rotate: true
+  xy: 2, 882
+  size: 34, 40
+  orig: 34, 40
+  offset: 0, 0
+  index: -1
+redcathood_foot_l_f
+  rotate: false
+  xy: 842, 839
+  size: 111, 48
+  orig: 111, 48
+  offset: 0, 0
+  index: -1
+redcathood_foot_r_f
+  rotate: false
+  xy: 678, 793
+  size: 88, 54
+  orig: 88, 54
+  offset: 0, 0
+  index: -1
+redcathood_front_left
+  rotate: true
+  xy: 110, 876
+  size: 38, 73
+  orig: 38, 73
+  offset: 0, 0
+  index: -1
+redcathood_front_main
+  rotate: true
+  xy: 683, 851
+  size: 43, 50
+  orig: 43, 50
+  offset: 0, 0
+  index: -1
+redcathood_front_right
+  rotate: false
+  xy: 542, 804
+  size: 68, 52
+  orig: 71, 53
+  offset: 0, 1
+  index: -1
+redcathood_hair_ac_b1
+  rotate: true
+  xy: 621, 605
+  size: 100, 128
+  orig: 100, 128
+  offset: 0, 0
+  index: -1
+redcathood_hair_ac_b2
+  rotate: true
+  xy: 185, 875
+  size: 36, 80
+  orig: 36, 80
+  offset: 0, 0
+  index: -1
+redcathood_hair_ac_ear_r
+  rotate: true
+  xy: 2, 828
+  size: 49, 55
+  orig: 49, 55
+  offset: 0, 0
+  index: -1
+redcathood_left_front
+  rotate: true
+  xy: 2, 765
+  size: 57, 112
+  orig: 57, 112
+  offset: 0, 0
+  index: -1
+redcathood_leg_l
+  rotate: false
+  xy: 751, 601
+  size: 210, 97
+  orig: 210, 97
+  offset: 0, 0
+  index: -1
+redcathood_leg_r
+  rotate: false
+  xy: 103, 663
+  size: 205, 89
+  orig: 205, 89
+  offset: 0, 0
+  index: -1
+redcathood_thigh_l
+  rotate: true
+  xy: 310, 634
+  size: 97, 100
+  orig: 97, 100
+  offset: 0, 0
+  index: -1
+redcathood_thigh_r
+  rotate: false
+  xy: 412, 624
+  size: 207, 90
+  orig: 207, 90
+  offset: 0, 0
+  index: -1
+righthair_down
+  rotate: true
+  xy: 202, 754
+  size: 62, 109
+  orig: 62, 109
+  offset: 0, 0
+  index: -1
+righthair_up
+  rotate: true
+  xy: 712, 896
+  size: 26, 81
+  orig: 26, 81
+  offset: 0, 0
+  index: -1
+smile_mouse
+  rotate: false
+  xy: 38, 918
+  size: 20, 4
+  orig: 20, 4
+  offset: 0, 0
+  index: -1
+white_eye_left
+  rotate: false
+  xy: 585, 902
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+white_eye_right
+  rotate: false
+  xy: 619, 902
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+
+cha2.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+front/arm_left2
+  rotate: false
+  xy: 244, 16
+  size: 83, 89
+  orig: 131, 92
+  offset: 0, 3
+  index: -1
+front/elbow_left
+  rotate: true
+  xy: 246, 128
+  size: 125, 63
+  orig: 125, 64
+  offset: 0, 1
+  index: -1
+front/finger_right
+  rotate: false
+  xy: 491, 145
+  size: 47, 38
+  orig: 47, 38
+  offset: 0, 0
+  index: -1
+front/finger_right_02
+  rotate: false
+  xy: 311, 107
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+front/finger_right_03
+  rotate: false
+  xy: 350, 108
+  size: 41, 31
+  orig: 41, 31
+  offset: 0, 0
+  index: -1
+front/finger_right_04
+  rotate: false
+  xy: 440, 144
+  size: 49, 39
+  orig: 49, 39
+  offset: 0, 0
+  index: -1
+front/finger_right_05
+  rotate: true
+  xy: 392, 143
+  size: 40, 46
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+front/finger_right_06
+  rotate: true
+  xy: 502, 2
+  size: 45, 36
+  orig: 45, 36
+  offset: 0, 0
+  index: -1
+front/finger_right_07
+  rotate: false
+  xy: 561, 72
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+front/finger_right_08
+  rotate: false
+  xy: 434, 107
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+front/hand_left
+  rotate: true
+  xy: 183, 14
+  size: 91, 59
+  orig: 93, 60
+  offset: 1, 0
+  index: -1
+front/hand_left_02
+  rotate: true
+  xy: 120, 10
+  size: 68, 61
+  orig: 70, 62
+  offset: 0, 1
+  index: -1
+front/hand_left_03
+  rotate: true
+  xy: 439, 38
+  size: 67, 61
+  orig: 67, 62
+  offset: 0, 1
+  index: -1
+front/hand_left_04
+  rotate: true
+  xy: 507, 186
+  size: 67, 61
+  orig: 67, 61
+  offset: 0, 0
+  index: -1
+front/hand_left_05
+  rotate: true
+  xy: 450, 185
+  size: 68, 55
+  orig: 70, 57
+  offset: 0, 2
+  index: -1
+front/hand_left_06
+  rotate: true
+  xy: 392, 185
+  size: 68, 56
+  orig: 68, 58
+  offset: 0, 2
+  index: -1
+front/hand_left_07
+  rotate: true
+  xy: 2, 6
+  size: 72, 57
+  orig: 72, 59
+  offset: 0, 2
+  index: -1
+front/hand_left_08
+  rotate: true
+  xy: 61, 8
+  size: 70, 57
+  orig: 72, 57
+  offset: 0, 0
+  index: -1
+front/lefthair_down
+  rotate: false
+  xy: 311, 141
+  size: 42, 112
+  orig: 42, 112
+  offset: 0, 0
+  index: -1
+front/redcathood_bell
+  rotate: true
+  xy: 393, 107
+  size: 34, 39
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+front/redcathood_cape_fur_l
+  rotate: true
+  xy: 570, 198
+  size: 55, 47
+  orig: 55, 47
+  offset: 0, 0
+  index: -1
+front/redcathood_cape_l
+  rotate: true
+  xy: 145, 107
+  size: 146, 99
+  orig: 146, 99
+  offset: 0, 0
+  index: -1
+front/redcathood_elbow_l_ac_b
+  rotate: true
+  xy: 473, 112
+  size: 30, 44
+  orig: 30, 44
+  offset: 0, 0
+  index: -1
+front/redcathood_elbow_l_ac_f
+  rotate: true
+  xy: 502, 49
+  size: 61, 57
+  orig: 61, 57
+  offset: 0, 0
+  index: -1
+front/redcathood_hair_ac_ear_l
+  rotate: false
+  xy: 540, 124
+  size: 51, 60
+  orig: 51, 60
+  offset: 0, 0
+  index: -1
+front/redcathood_hair_ac_f1
+  rotate: true
+  xy: 2, 80
+  size: 173, 141
+  orig: 173, 141
+  offset: 0, 0
+  index: -1
+front/redcathood_hair_ac_f2
+  rotate: false
+  xy: 355, 171
+  size: 35, 82
+  orig: 35, 82
+  offset: 0, 0
+  index: -1
+front/redcathood_ribbon_b_r
+  rotate: true
+  xy: 329, 18
+  size: 87, 108
+  orig: 87, 108
+  offset: 0, 0
+  index: -1

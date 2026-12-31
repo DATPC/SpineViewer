@@ -1,0 +1,27 @@
+
+guitar.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+MagicSchoolUniform_guitar_body
+  rotate: false
+  xy: 367, 2
+  size: 266, 242
+  orig: 270, 242
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_guitar_neck
+  rotate: false
+  xy: 2, 58
+  size: 363, 186
+  orig: 363, 186
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_guitar_strap
+  rotate: false
+  xy: 635, 74
+  size: 69, 170
+  orig: 70, 171
+  offset: 0, 1
+  index: -1

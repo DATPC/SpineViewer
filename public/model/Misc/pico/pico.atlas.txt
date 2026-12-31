@@ -1,0 +1,83 @@
+
+pico.png
+size: 256,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm_l
+  rotate: true
+  xy: 2, 310
+  size: 60, 63
+  orig: 62, 65
+  offset: 1, 1
+  index: -1
+arm_r
+  rotate: true
+  xy: 154, 283
+  size: 56, 95
+  orig: 59, 97
+  offset: 2, 1
+  index: -1
+body
+  rotate: false
+  xy: 2, 2
+  size: 209, 200
+  orig: 216, 200
+  offset: 0, 0
+  index: -1
+eye_l
+  rotate: false
+  xy: 26, 378
+  size: 18, 15
+  orig: 22, 17
+  offset: 2, 1
+  index: -1
+eye_r
+  rotate: false
+  xy: 2, 379
+  size: 22, 14
+  orig: 29, 16
+  offset: 4, 1
+  index: -1
+foot_l
+  rotate: true
+  xy: 69, 363
+  size: 30, 36
+  orig: 32, 38
+  offset: 1, 1
+  index: -1
+foot_r
+  rotate: true
+  xy: 107, 362
+  size: 31, 36
+  orig: 35, 38
+  offset: 3, 1
+  index: -1
+leaf_L
+  rotate: false
+  xy: 67, 286
+  size: 85, 53
+  orig: 86, 53
+  offset: 1, 0
+  index: -1
+leaf_R
+  rotate: false
+  xy: 145, 341
+  size: 102, 52
+  orig: 102, 52
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 46, 372
+  size: 21, 21
+  orig: 23, 26
+  offset: 1, 4
+  index: -1
+s
+  rotate: false
+  xy: 2, 204
+  size: 237, 77
+  orig: 239, 79
+  offset: 1, 1
+  index: -1

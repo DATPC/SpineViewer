@@ -1,0 +1,35 @@
+.player {
+    display: block;
+    width: 100%;
+    height: 100dvh;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    z-index: 1;
+    margin: 10px;
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    top: 20px;
+    left: 20px;
+}
+
+input[type='file'] {
+    display: none;
+}
+
+select {
+    width: 160px;
+}
+
+label:has(input[type='file']) {
+    border: 1px solid;
+    padding: 10px;
+    background-color: white;
+}
+
+body {
+    background-color: #fecdc6;
+}

@@ -1,0 +1,27 @@
+
+guitar.png
+size: 752,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CottonCandy_guitar_body
+  rotate: false
+  xy: 408, 4
+  size: 265, 242
+  orig: 267, 244
+  offset: 1, 1
+  index: -1
+CottonCandy_guitar_neck
+  rotate: false
+  xy: 4, 45
+  size: 400, 201
+  orig: 402, 203
+  offset: 1, 1
+  index: -1
+CottonCandy_guitar_strap
+  rotate: false
+  xy: 677, 80
+  size: 69, 166
+  orig: 71, 169
+  offset: 1, 1
+  index: -1

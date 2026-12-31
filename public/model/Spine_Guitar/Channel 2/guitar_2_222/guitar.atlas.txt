@@ -1,0 +1,27 @@
+
+guitar.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guitar_body_222
+  rotate: false
+  xy: 354, 6
+  size: 265, 240
+  orig: 265, 240
+  offset: 0, 0
+  index: -1
+guitar_neck_222
+  rotate: false
+  xy: 2, 73
+  size: 350, 173
+  orig: 350, 173
+  offset: 0, 0
+  index: -1
+guitar_strap_222
+  rotate: true
+  xy: 2, 2
+  size: 69, 166
+  orig: 69, 166
+  offset: 0, 0
+  index: -1

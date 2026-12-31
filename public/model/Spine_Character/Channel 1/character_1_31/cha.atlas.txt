@@ -1,0 +1,677 @@
+
+cha.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+MagicSchoolUniform_arm_r
+  rotate: true
+  xy: 566, 288
+  size: 61, 171
+  orig: 61, 171
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_body_ac1
+  rotate: false
+  xy: 660, 253
+  size: 88, 21
+  orig: 88, 21
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_body_down
+  rotate: false
+  xy: 570, 493
+  size: 241, 122
+  orig: 241, 122
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_body_down2
+  rotate: false
+  xy: 497, 312
+  size: 67, 49
+  orig: 67, 49
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_body_down_ac_1
+  rotate: false
+  xy: 807, 214
+  size: 159, 43
+  orig: 159, 43
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_body_top_2
+  rotate: true
+  xy: 809, 259
+  size: 143, 171
+  orig: 144, 172
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_elbow_r_ac
+  rotate: false
+  xy: 1008, 472
+  size: 12, 24
+  orig: 12, 24
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_elbow_r_b
+  rotate: false
+  xy: 273, 499
+  size: 17, 26
+  orig: 17, 26
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_elbow_r_f
+  rotate: true
+  xy: 750, 205
+  size: 95, 55
+  orig: 96, 55
+  offset: 1, 0
+  index: -1
+MagicSchoolUniform_face_ac_1_f
+  rotate: false
+  xy: 497, 405
+  size: 70, 92
+  orig: 70, 99
+  offset: 0, 7
+  index: -1
+MagicSchoolUniform_face_ac_2
+  rotate: true
+  xy: 1008, 504
+  size: 10, 13
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_hair_ac1
+  rotate: true
+  xy: 2, 2
+  size: 89, 100
+  orig: 91, 103
+  offset: 2, 3
+  index: -1
+MagicSchoolUniform_hair_ac2_1
+  rotate: true
+  xy: 982, 165
+  size: 132, 38
+  orig: 132, 38
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_hair_ac2_2
+  rotate: true
+  xy: 402, 221
+  size: 99, 91
+  orig: 99, 91
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_jaket_down_b
+  rotate: false
+  xy: 497, 363
+  size: 68, 40
+  orig: 68, 40
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_jaket_down_f_l
+  rotate: false
+  xy: 2, 341
+  size: 269, 184
+  orig: 269, 184
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_jaket_down_f_r
+  rotate: true
+  xy: 751, 356
+  size: 82, 56
+  orig: 82, 56
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_jaket_top_l
+  rotate: true
+  xy: 569, 351
+  size: 140, 180
+  orig: 140, 181
+  offset: 0, 1
+  index: -1
+MagicSchoolUniform_jaket_top_r_1
+  rotate: true
+  xy: 401, 172
+  size: 47, 74
+  orig: 47, 75
+  offset: 0, 1
+  index: -1
+MagicSchoolUniform_leg_l
+  rotate: false
+  xy: 2, 527
+  size: 288, 88
+  orig: 288, 88
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_leg_r
+  rotate: false
+  xy: 292, 499
+  size: 276, 116
+  orig: 276, 116
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_neck_ac_1
+  rotate: true
+  xy: 963, 79
+  size: 64, 55
+  orig: 64, 55
+  offset: 0, 0
+  index: -1
+MagicSchoolUniform_necktie
+  rotate: true
+  xy: 751, 440
+  size: 51, 60
+  orig: 51, 60
+  offset: 0, 0
+  index: -1
+backhair_left
+  rotate: true
+  xy: 273, 322
+  size: 175, 222
+  orig: 175, 222
+  offset: 0, 0
+  index: -1
+backhair_right
+  rotate: true
+  xy: 813, 404
+  size: 118, 193
+  orig: 118, 193
+  offset: 0, 0
+  index: -1
+body_neck
+  rotate: true
+  xy: 495, 256
+  size: 54, 64
+  orig: 54, 64
+  offset: 0, 0
+  index: -1
+brow_left
+  rotate: true
+  xy: 265, 307
+  size: 32, 6
+  orig: 32, 6
+  offset: 0, 0
+  index: -1
+brow_right
+  rotate: true
+  xy: 113, 184
+  size: 25, 8
+  orig: 25, 8
+  offset: 0, 0
+  index: -1
+close_eye_left
+  rotate: true
+  xy: 739, 313
+  size: 36, 9
+  orig: 36, 9
+  offset: 0, 0
+  index: -1
+close_eye_right
+  rotate: true
+  xy: 968, 205
+  size: 27, 8
+  orig: 27, 8
+  offset: 0, 0
+  index: -1
+ear
+  rotate: true
+  xy: 223, 134
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+elbow_right
+  rotate: false
+  xy: 113, 121
+  size: 108, 38
+  orig: 108, 38
+  offset: 0, 0
+  index: -1
+eye_left
+  rotate: true
+  xy: 369, 177
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+eye_right
+  rotate: false
+  xy: 963, 182
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+eye_shadow
+  rotate: true
+  xy: 1008, 425
+  size: 45, 10
+  orig: 46, 11
+  offset: 1, 0
+  index: -1
+eyebrow_down_left
+  rotate: true
+  xy: 265, 285
+  size: 20, 6
+  orig: 20, 6
+  offset: 0, 0
+  index: -1
+eyebrow_down_right
+  rotate: false
+  xy: 1008, 516
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1
+eyebrow_up_left
+  rotate: false
+  xy: 981, 145
+  size: 41, 18
+  orig: 41, 19
+  offset: 0, 0
+  index: -1
+eyebrow_up_right
+  rotate: true
+  xy: 963, 154
+  size: 26, 16
+  orig: 27, 16
+  offset: 1, 0
+  index: -1
+face
+  rotate: true
+  xy: 807, 70
+  size: 142, 154
+  orig: 144, 154
+  offset: 0, 0
+  index: -1
+face_shadow
+  rotate: false
+  xy: 561, 213
+  size: 97, 73
+  orig: 97, 73
+  offset: 0, 0
+  index: -1
+fronthair_left
+  rotate: false
+  xy: 982, 299
+  size: 40, 103
+  orig: 40, 103
+  offset: 0, 0
+  index: -1
+fronthair_main
+  rotate: true
+  xy: 2, 93
+  size: 52, 104
+  orig: 53, 105
+  offset: 0, 1
+  index: -1
+fronthair_right
+  rotate: true
+  xy: 259, 129
+  size: 105, 108
+  orig: 106, 108
+  offset: 0, 0
+  index: -1
+hand_right
+  rotate: false
+  xy: 660, 171
+  size: 76, 52
+  orig: 76, 53
+  offset: 0, 0
+  index: -1
+hand_right_02
+  rotate: false
+  xy: 559, 161
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1
+hand_right_03
+  rotate: true
+  xy: 477, 161
+  size: 49, 51
+  orig: 49, 51
+  offset: 0, 0
+  index: -1
+hand_right_04
+  rotate: false
+  xy: 392, 124
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+hand_right_05
+  rotate: true
+  xy: 738, 161
+  size: 42, 55
+  orig: 42, 55
+  offset: 0, 0
+  index: -1
+hand_right_06
+  rotate: true
+  xy: 751, 302
+  size: 52, 56
+  orig: 52, 56
+  offset: 0, 0
+  index: -1
+hand_right_07
+  rotate: false
+  xy: 495, 212
+  size: 62, 42
+  orig: 62, 42
+  offset: 0, 0
+  index: -1
+hand_right_08
+  rotate: true
+  xy: 963, 32
+  size: 45, 55
+  orig: 45, 55
+  offset: 0, 0
+  index: -1
+happy_eye
+  rotate: true
+  xy: 739, 276
+  size: 35, 9
+  orig: 35, 10
+  offset: 0, 1
+  index: -1
+happy_eye2
+  rotate: true
+  xy: 968, 234
+  size: 23, 9
+  orig: 23, 9
+  offset: 0, 0
+  index: -1
+happy_mouse
+  rotate: true
+  xy: 1008, 404
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+happy_mouse2
+  rotate: true
+  xy: 265, 260
+  size: 23, 5
+  orig: 23, 5
+  offset: 0, 0
+  index: -1
+happy_mouse2-1
+  rotate: true
+  xy: 265, 236
+  size: 22, 5
+  orig: 23, 5
+  offset: 1, 0
+  index: -1
+happy_mouse3
+  rotate: true
+  xy: 259, 243
+  size: 19, 4
+  orig: 19, 4
+  offset: 0, 0
+  index: -1
+lefthair_back
+  rotate: true
+  xy: 2, 211
+  size: 128, 130
+  orig: 128, 130
+  offset: 0, 0
+  index: -1
+lefthair_front
+  rotate: true
+  xy: 273, 236
+  size: 84, 127
+  orig: 84, 127
+  offset: 0, 0
+  index: -1
+lefthair_up
+  rotate: true
+  xy: 134, 286
+  size: 53, 129
+  orig: 58, 129
+  offset: 3, 0
+  index: -1
+mainhair
+  rotate: false
+  xy: 134, 161
+  size: 123, 123
+  orig: 123, 123
+  offset: 0, 0
+  index: -1
+mouse
+  rotate: false
+  xy: 1008, 498
+  size: 13, 4
+  orig: 13, 4
+  offset: 0, 0
+  index: -1
+nose
+  rotate: true
+  xy: 963, 145
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+point_hair
+  rotate: true
+  xy: 369, 199
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+righthair_down
+  rotate: true
+  xy: 2, 147
+  size: 62, 109
+  orig: 62, 109
+  offset: 0, 0
+  index: -1
+righthair_up
+  rotate: true
+  xy: 660, 225
+  size: 26, 81
+  orig: 26, 81
+  offset: 0, 0
+  index: -1
+smile_mouse
+  rotate: true
+  xy: 259, 264
+  size: 20, 4
+  orig: 20, 4
+  offset: 0, 0
+  index: -1
+thigh_left
+  rotate: true
+  xy: 108, 20
+  size: 99, 101
+  orig: 99, 101
+  offset: 0, 0
+  index: -1
+thigh_right
+  rotate: false
+  xy: 813, 524
+  size: 208, 91
+  orig: 209, 91
+  offset: 0, 0
+  index: -1
+white_eye_left
+  rotate: false
+  xy: 223, 112
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+white_eye_right
+  rotate: false
+  xy: 369, 155
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+
+cha2.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+front/MagicSchoolUniform_arm_l
+  rotate: true
+  xy: 2, 13
+  size: 113, 130
+  orig: 114, 171
+  offset: 1, 41
+  index: -1
+front/MagicSchoolUniform_body_top_ac1_1
+  rotate: true
+  xy: 766, 38
+  size: 41, 32
+  orig: 41, 32
+  offset: 0, 0
+  index: -1
+front/MagicSchoolUniform_collar_l_2
+  rotate: true
+  xy: 631, 70
+  size: 56, 57
+  orig: 56, 58
+  offset: 0, 0
+  index: -1
+front/MagicSchoolUniform_elbow_l_b
+  rotate: true
+  xy: 726, 3
+  size: 26, 32
+  orig: 26, 39
+  offset: 0, 7
+  index: -1
+front/MagicSchoolUniform_elbow_l_f
+  rotate: true
+  xy: 134, 11
+  size: 115, 82
+  orig: 115, 82
+  offset: 0, 0
+  index: -1
+front/elbow_left
+  rotate: false
+  xy: 218, 63
+  size: 125, 63
+  orig: 125, 64
+  offset: 0, 1
+  index: -1
+front/finger_right
+  rotate: true
+  xy: 726, 31
+  size: 47, 38
+  orig: 47, 38
+  offset: 0, 0
+  index: -1
+front/finger_right_02
+  rotate: true
+  xy: 800, 50
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+front/finger_right_03
+  rotate: false
+  xy: 766, 5
+  size: 41, 31
+  orig: 41, 31
+  offset: 0, 0
+  index: -1
+front/finger_right_04
+  rotate: true
+  xy: 685, 19
+  size: 49, 39
+  orig: 49, 39
+  offset: 0, 0
+  index: -1
+front/finger_right_05
+  rotate: false
+  xy: 690, 80
+  size: 40, 46
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+front/finger_right_06
+  rotate: true
+  xy: 732, 81
+  size: 45, 36
+  orig: 45, 36
+  offset: 0, 0
+  index: -1
+front/finger_right_07
+  rotate: false
+  xy: 633, 18
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+front/finger_right_08
+  rotate: true
+  xy: 770, 89
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+front/hand_left
+  rotate: false
+  xy: 218, 2
+  size: 91, 59
+  orig: 93, 60
+  offset: 1, 0
+  index: -1
+front/hand_left_02
+  rotate: false
+  xy: 345, 65
+  size: 68, 61
+  orig: 70, 62
+  offset: 0, 1
+  index: -1
+front/hand_left_03
+  rotate: false
+  xy: 425, 6
+  size: 67, 61
+  orig: 67, 62
+  offset: 0, 1
+  index: -1
+front/hand_left_04
+  rotate: false
+  xy: 494, 6
+  size: 67, 61
+  orig: 67, 61
+  offset: 0, 0
+  index: -1
+front/hand_left_05
+  rotate: false
+  xy: 563, 13
+  size: 68, 55
+  orig: 70, 57
+  offset: 0, 2
+  index: -1
+front/hand_left_06
+  rotate: false
+  xy: 561, 70
+  size: 68, 56
+  orig: 68, 58
+  offset: 0, 2
+  index: -1
+front/hand_left_07
+  rotate: false
+  xy: 415, 69
+  size: 72, 57
+  orig: 72, 59
+  offset: 0, 2
+  index: -1
+front/hand_left_08
+  rotate: false
+  xy: 489, 69
+  size: 70, 57
+  orig: 72, 57
+  offset: 0, 0
+  index: -1
+front/lefthair_down
+  rotate: true
+  xy: 311, 19
+  size: 42, 112
+  orig: 42, 112
+  offset: 0, 0
+  index: -1

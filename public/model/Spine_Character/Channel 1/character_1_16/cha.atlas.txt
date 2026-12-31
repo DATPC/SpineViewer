@@ -1,0 +1,670 @@
+
+cha.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm_right
+  rotate: true
+  xy: 2, 31
+  size: 49, 165
+  orig: 49, 166
+  offset: 0, 1
+  index: -1
+backhair_left
+  rotate: false
+  xy: 2, 82
+  size: 175, 222
+  orig: 175, 222
+  offset: 0, 0
+  index: -1
+backhair_right
+  rotate: true
+  xy: 697, 392
+  size: 118, 193
+  orig: 118, 193
+  offset: 0, 0
+  index: -1
+backpants_left
+  rotate: false
+  xy: 697, 152
+  size: 99, 97
+  orig: 99, 97
+  offset: 0, 0
+  index: -1
+backpants_rihgt
+  rotate: false
+  xy: 630, 267
+  size: 65, 84
+  orig: 65, 84
+  offset: 0, 0
+  index: -1
+body_neck
+  rotate: false
+  xy: 606, 37
+  size: 54, 64
+  orig: 54, 64
+  offset: 0, 0
+  index: -1
+brow_left
+  rotate: false
+  xy: 85, 2
+  size: 32, 6
+  orig: 32, 6
+  offset: 0, 0
+  index: -1
+brow_right
+  rotate: true
+  xy: 387, 67
+  size: 25, 8
+  orig: 25, 8
+  offset: 0, 0
+  index: -1
+close_eye_left
+  rotate: true
+  xy: 755, 23
+  size: 36, 9
+  orig: 36, 9
+  offset: 0, 0
+  index: -1
+close_eye_right
+  rotate: true
+  xy: 169, 53
+  size: 27, 8
+  orig: 27, 8
+  offset: 0, 0
+  index: -1
+clothes_BlackOnepiece_ac_left
+  rotate: false
+  xy: 826, 296
+  size: 42, 38
+  orig: 42, 38
+  offset: 0, 0
+  index: -1
+clothes_BlackOnepiece_ac_right
+  rotate: false
+  xy: 738, 61
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+clothes_BlackOnepiece_bot
+  rotate: false
+  xy: 2, 306
+  size: 268, 204
+  orig: 268, 210
+  offset: 0, 0
+  index: -1
+clothes_BlackOnepiece_bot_back
+  rotate: true
+  xy: 566, 109
+  size: 40, 22
+  orig: 40, 22
+  offset: 0, 0
+  index: -1
+clothes_BlackOnepiece_leftfoot
+  rotate: true
+  xy: 416, 252
+  size: 121, 68
+  orig: 121, 68
+  offset: 0, 0
+  index: -1
+clothes_BlackOnepiece_top
+  rotate: false
+  xy: 486, 258
+  size: 142, 93
+  orig: 142, 93
+  offset: 0, 0
+  index: -1
+clothes_BlackOneribbon
+  rotate: false
+  xy: 490, 32
+  size: 60, 75
+  orig: 60, 75
+  offset: 0, 0
+  index: -1
+clothes_Choker
+  rotate: true
+  xy: 826, 251
+  size: 43, 34
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+clothes_LittleDevil_arm_l_ac_b
+  rotate: true
+  xy: 719, 22
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+clothes_LittleDevil_elbow_r_ac_b
+  rotate: false
+  xy: 453, 220
+  size: 13, 30
+  orig: 13, 30
+  offset: 0, 0
+  index: -1
+clothes_LittleDevil_elbow_r_ac_f
+  rotate: true
+  xy: 451, 4
+  size: 22, 30
+  orig: 22, 30
+  offset: 0, 0
+  index: -1
+clothes_LittleDevil_top_01
+  rotate: true
+  xy: 499, 353
+  size: 157, 196
+  orig: 157, 196
+  offset: 0, 0
+  index: -1
+clothes_LittleDevil_top_r_03
+  rotate: true
+  xy: 490, 2
+  size: 28, 55
+  orig: 28, 62
+  offset: 0, 4
+  index: -1
+clothes_fin
+  rotate: true
+  xy: 272, 375
+  size: 135, 225
+  orig: 135, 225
+  offset: 0, 0
+  index: -1
+ear
+  rotate: true
+  xy: 565, 4
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+elbow_right
+  rotate: false
+  xy: 892, 342
+  size: 108, 38
+  orig: 108, 38
+  offset: 0, 0
+  index: -1
+elbow_right02
+  rotate: false
+  xy: 662, 61
+  size: 64, 35
+  orig: 64, 35
+  offset: 0, 0
+  index: -1
+eye_left
+  rotate: false
+  xy: 1002, 325
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+eye_right
+  rotate: false
+  xy: 776, 76
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+eye_shadow
+  rotate: false
+  xy: 828, 336
+  size: 45, 10
+  orig: 46, 11
+  offset: 1, 0
+  index: -1
+eyebrow_down_left
+  rotate: true
+  xy: 486, 353
+  size: 20, 6
+  orig: 20, 6
+  offset: 0, 0
+  index: -1
+eyebrow_down_right
+  rotate: true
+  xy: 596, 139
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1
+eyebrow_up_left_makeup
+  rotate: false
+  xy: 85, 10
+  size: 41, 19
+  orig: 41, 19
+  offset: 0, 0
+  index: -1
+eyebrow_up_right_makeup
+  rotate: true
+  xy: 547, 2
+  size: 27, 16
+  orig: 27, 16
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 272, 219
+  size: 142, 154
+  orig: 144, 154
+  offset: 0, 0
+  index: -1
+face_makeup
+  rotate: true
+  xy: 451, 28
+  size: 78, 37
+  orig: 80, 45
+  offset: 1, 4
+  index: -1
+face_shadow
+  rotate: true
+  xy: 798, 152
+  size: 97, 73
+  orig: 97, 73
+  offset: 0, 0
+  index: -1
+fronthair_left
+  rotate: true
+  xy: 461, 109
+  size: 40, 103
+  orig: 40, 103
+  offset: 0, 0
+  index: -1
+fronthair_main
+  rotate: false
+  xy: 397, 2
+  size: 52, 104
+  orig: 53, 105
+  offset: 0, 1
+  index: -1
+fronthair_right
+  rotate: true
+  xy: 486, 151
+  size: 105, 108
+  orig: 106, 108
+  offset: 0, 0
+  index: -1
+hand_right
+  rotate: true
+  xy: 552, 31
+  size: 76, 52
+  orig: 76, 53
+  offset: 0, 0
+  index: -1
+hand_right_02
+  rotate: false
+  xy: 606, 103
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1
+hand_right_03
+  rotate: false
+  xy: 738, 99
+  size: 49, 51
+  orig: 49, 51
+  offset: 0, 0
+  index: -1
+hand_right_04
+  rotate: false
+  xy: 846, 104
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+hand_right_05
+  rotate: true
+  xy: 662, 17
+  size: 42, 55
+  orig: 42, 55
+  offset: 0, 0
+  index: -1
+hand_right_06
+  rotate: true
+  xy: 680, 98
+  size: 52, 56
+  orig: 52, 56
+  offset: 0, 0
+  index: -1
+hand_right_07
+  rotate: false
+  xy: 828, 348
+  size: 62, 42
+  orig: 62, 42
+  offset: 0, 0
+  index: -1
+hand_right_08
+  rotate: true
+  xy: 789, 105
+  size: 45, 55
+  orig: 45, 55
+  offset: 0, 0
+  index: -1
+happy_eye2_makeup
+  rotate: true
+  xy: 468, 227
+  size: 23, 9
+  orig: 23, 9
+  offset: 0, 0
+  index: -1
+happy_eye_makeup
+  rotate: false
+  xy: 128, 14
+  size: 35, 15
+  orig: 35, 15
+  offset: 0, 0
+  index: -1
+happy_mouse
+  rotate: false
+  xy: 128, 2
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+happy_mouse2
+  rotate: true
+  xy: 483, 3
+  size: 23, 5
+  orig: 23, 5
+  offset: 0, 0
+  index: -1
+happy_mouse2-1
+  rotate: true
+  xy: 479, 228
+  size: 22, 5
+  orig: 23, 5
+  offset: 1, 0
+  index: -1
+happy_mouse3
+  rotate: true
+  xy: 590, 130
+  size: 19, 4
+  orig: 19, 4
+  offset: 0, 0
+  index: -1
+lefthair_back
+  rotate: true
+  xy: 892, 382
+  size: 128, 130
+  orig: 128, 130
+  offset: 0, 0
+  index: -1
+lefthair_front
+  rotate: true
+  xy: 697, 251
+  size: 84, 127
+  orig: 84, 127
+  offset: 0, 0
+  index: -1
+lefthair_up
+  rotate: true
+  xy: 697, 337
+  size: 53, 129
+  orig: 58, 129
+  offset: 3, 0
+  index: -1
+leg_right
+  rotate: false
+  xy: 179, 2
+  size: 206, 90
+  orig: 206, 90
+  offset: 0, 0
+  index: -1
+mainhair
+  rotate: false
+  xy: 272, 94
+  size: 123, 123
+  orig: 123, 123
+  offset: 0, 0
+  index: -1
+mouse
+  rotate: false
+  xy: 606, 31
+  size: 13, 4
+  orig: 13, 4
+  offset: 0, 0
+  index: -1
+nose
+  rotate: false
+  xy: 119, 2
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+point_hair
+  rotate: false
+  xy: 416, 220
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+righthair_down
+  rotate: false
+  xy: 397, 108
+  size: 62, 109
+  orig: 62, 109
+  offset: 0, 0
+  index: -1
+righthair_up
+  rotate: true
+  xy: 2, 3
+  size: 26, 81
+  orig: 26, 81
+  offset: 0, 0
+  index: -1
+smile_mouse
+  rotate: false
+  xy: 630, 261
+  size: 20, 4
+  orig: 20, 4
+  offset: 0, 0
+  index: -1
+thigh_left
+  rotate: false
+  xy: 596, 155
+  size: 99, 101
+  orig: 99, 101
+  offset: 0, 0
+  index: -1
+thigh_right
+  rotate: true
+  xy: 179, 96
+  size: 208, 91
+  orig: 209, 91
+  offset: 0, 0
+  index: -1
+white_eye_left
+  rotate: true
+  xy: 1002, 348
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+white_eye_right
+  rotate: false
+  xy: 795, 83
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+
+cha2.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+front/arm_left
+  rotate: false
+  xy: 686, 55
+  size: 72, 71
+  orig: 81, 71
+  offset: 0, 0
+  index: -1
+front/arm_left2
+  rotate: true
+  xy: 595, 43
+  size: 83, 89
+  orig: 131, 92
+  offset: 0, 3
+  index: -1
+front/clothes_BlackOnepiece_bot_front
+  rotate: false
+  xy: 228, 2
+  size: 124, 59
+  orig: 124, 59
+  offset: 0, 0
+  index: -1
+front/clothes_BlackOnepiece_rightfoot
+  rotate: false
+  xy: 355, 65
+  size: 124, 61
+  orig: 124, 62
+  offset: 0, 1
+  index: -1
+front/clothes_LittleDevil_arm_l_ac_f
+  rotate: false
+  xy: 975, 44
+  size: 46, 42
+  orig: 46, 44
+  offset: 0, 2
+  index: -1
+front/clothes_LittleDevil_top_03
+  rotate: true
+  xy: 900, 18
+  size: 45, 63
+  orig: 45, 63
+  offset: 0, 0
+  index: -1
+front/elbow_left
+  rotate: false
+  xy: 228, 63
+  size: 125, 63
+  orig: 125, 64
+  offset: 0, 1
+  index: -1
+front/finger_right
+  rotate: false
+  xy: 975, 88
+  size: 47, 38
+  orig: 47, 38
+  offset: 0, 0
+  index: -1
+front/finger_right_02
+  rotate: false
+  xy: 45, 5
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+front/finger_right_03
+  rotate: false
+  xy: 2, 6
+  size: 41, 31
+  orig: 41, 31
+  offset: 0, 0
+  index: -1
+front/finger_right_04
+  rotate: false
+  xy: 586, 2
+  size: 49, 39
+  orig: 49, 39
+  offset: 0, 0
+  index: -1
+front/finger_right_05
+  rotate: true
+  xy: 965, 2
+  size: 40, 46
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+front/finger_right_06
+  rotate: false
+  xy: 637, 5
+  size: 45, 36
+  orig: 45, 36
+  offset: 0, 0
+  index: -1
+front/finger_right_07
+  rotate: false
+  xy: 686, 3
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+front/finger_right_08
+  rotate: false
+  xy: 84, 3
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+front/hand_left
+  rotate: false
+  xy: 354, 2
+  size: 91, 59
+  orig: 93, 60
+  offset: 1, 0
+  index: -1
+front/hand_left_02
+  rotate: false
+  xy: 447, 2
+  size: 68, 61
+  orig: 70, 62
+  offset: 0, 1
+  index: -1
+front/hand_left_03
+  rotate: false
+  xy: 906, 65
+  size: 67, 61
+  orig: 67, 62
+  offset: 0, 1
+  index: -1
+front/hand_left_04
+  rotate: false
+  xy: 517, 21
+  size: 67, 61
+  orig: 67, 61
+  offset: 0, 0
+  index: -1
+front/hand_left_05
+  rotate: false
+  xy: 760, 12
+  size: 68, 55
+  orig: 70, 57
+  offset: 0, 2
+  index: -1
+front/hand_left_06
+  rotate: false
+  xy: 830, 11
+  size: 68, 56
+  orig: 68, 58
+  offset: 0, 2
+  index: -1
+front/hand_left_07
+  rotate: false
+  xy: 760, 69
+  size: 72, 57
+  orig: 72, 59
+  offset: 0, 2
+  index: -1
+front/hand_left_08
+  rotate: false
+  xy: 834, 69
+  size: 70, 57
+  orig: 72, 57
+  offset: 0, 0
+  index: -1
+front/lefthair_down
+  rotate: true
+  xy: 481, 84
+  size: 42, 112
+  orig: 42, 112
+  offset: 0, 0
+  index: -1
+front/leg_left
+  rotate: false
+  xy: 2, 39
+  size: 224, 87
+  orig: 224, 87
+  offset: 0, 0
+  index: -1

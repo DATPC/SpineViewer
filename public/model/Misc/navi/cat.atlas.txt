@@ -1,0 +1,97 @@
+
+cat.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm_l
+  rotate: true
+  xy: 113, 20
+  size: 43, 34
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+arm_r
+  rotate: false
+  xy: 522, 132
+  size: 74, 32
+  orig: 74, 34
+  offset: 0, 2
+  index: -1
+body
+  rotate: true
+  xy: 2, 65
+  size: 189, 114
+  orig: 189, 122
+  offset: 0, 8
+  index: -1
+cushion
+  rotate: false
+  xy: 118, 126
+  size: 370, 128
+  orig: 372, 130
+  offset: 1, 1
+  index: -1
+ear_l
+  rotate: false
+  xy: 118, 87
+  size: 32, 37
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 490, 126
+  size: 30, 38
+  orig: 33, 38
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 490, 166
+  size: 88, 69
+  orig: 88, 69
+  offset: 0, 0
+  index: -1
+neck_ac_01
+  rotate: true
+  xy: 561, 186
+  size: 68, 23
+  orig: 70, 34
+  offset: 1, 10
+  index: -1
+neck_ac_02
+  rotate: true
+  xy: 118, 66
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+s
+  rotate: false
+  xy: 153, 2
+  size: 397, 122
+  orig: 399, 124
+  offset: 1, 1
+  index: -1
+tail
+  rotate: false
+  xy: 2, 6
+  size: 109, 57
+  orig: 109, 58
+  offset: 0, 0
+  index: -1
+whisker_l
+  rotate: true
+  xy: 586, 211
+  size: 43, 19
+  orig: 43, 19
+  offset: 0, 0
+  index: -1
+whisker_r
+  rotate: false
+  xy: 113, 3
+  size: 38, 15
+  orig: 38, 15
+  offset: 0, 0
+  index: -1

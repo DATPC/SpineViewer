@@ -1,0 +1,782 @@
+
+cha.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+StreetBunnyCap_arm_r
+  rotate: true
+  xy: 479, 499
+  size: 66, 177
+  orig: 66, 177
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_backhair_l
+  rotate: true
+  xy: 2, 541
+  size: 54, 111
+  orig: 54, 111
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_backhair_l1
+  rotate: true
+  xy: 2, 643
+  size: 31, 79
+  orig: 31, 79
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_bag_b
+  rotate: true
+  xy: 244, 288
+  size: 122, 129
+  orig: 122, 129
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_bag_l_b
+  rotate: true
+  xy: 499, 624
+  size: 36, 118
+  orig: 36, 118
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_bag_r_b
+  rotate: true
+  xy: 428, 668
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_bag_r_f
+  rotate: false
+  xy: 718, 559
+  size: 68, 54
+  orig: 68, 54
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_body1
+  rotate: false
+  xy: 155, 639
+  size: 147, 31
+  orig: 147, 31
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_body2
+  rotate: true
+  xy: 235, 99
+  size: 161, 225
+  orig: 161, 225
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_body_b
+  rotate: false
+  xy: 83, 642
+  size: 70, 31
+  orig: 70, 31
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_body_b2
+  rotate: true
+  xy: 423, 575
+  size: 50, 55
+  orig: 50, 55
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_body_down
+  rotate: true
+  xy: 809, 194
+  size: 167, 173
+  orig: 167, 174
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_body_l
+  rotate: true
+  xy: 375, 262
+  size: 128, 276
+  orig: 128, 276
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_body_r1
+  rotate: true
+  xy: 658, 488
+  size: 69, 91
+  orig: 69, 91
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_body_r2
+  rotate: true
+  xy: 280, 511
+  size: 62, 197
+  orig: 62, 197
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_cap_b
+  rotate: false
+  xy: 66, 597
+  size: 57, 43
+  orig: 57, 43
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_collar_r_s
+  rotate: true
+  xy: 729, 615
+  size: 39, 64
+  orig: 39, 64
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_elbow_r_b
+  rotate: true
+  xy: 571, 662
+  size: 19, 41
+  orig: 19, 41
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_elbow_r_f
+  rotate: false
+  xy: 751, 484
+  size: 103, 73
+  orig: 103, 74
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_foot_r
+  rotate: false
+  xy: 284, 584
+  size: 84, 48
+  orig: 84, 48
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_hair_l_ac1
+  rotate: true
+  xy: 346, 671
+  size: 10, 12
+  orig: 10, 12
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_hair_l_ac2
+  rotate: false
+  xy: 900, 609
+  size: 42, 42
+  orig: 42, 42
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_hair_l_ac3
+  rotate: false
+  xy: 614, 662
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_hair_r_ac1
+  rotate: true
+  xy: 370, 629
+  size: 40, 44
+  orig: 40, 44
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_hair_r_ac2
+  rotate: false
+  xy: 635, 662
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_lace_b
+  rotate: false
+  xy: 737, 659
+  size: 52, 22
+  orig: 52, 22
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_lace_f
+  rotate: false
+  xy: 959, 646
+  size: 63, 35
+  orig: 63, 35
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_leg_r
+  rotate: false
+  xy: 765, 363
+  size: 204, 92
+  orig: 206, 99
+  offset: 2, 7
+  index: -1
+StreetBunnyCap_neck_ac1
+  rotate: false
+  xy: 125, 592
+  size: 50, 45
+  orig: 50, 45
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_phone_ac1
+  rotate: false
+  xy: 791, 656
+  size: 26, 25
+  orig: 26, 25
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_phone_ac2
+  rotate: false
+  xy: 916, 653
+  size: 41, 28
+  orig: 41, 28
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_phone_ac3
+  rotate: false
+  xy: 449, 665
+  size: 26, 16
+  orig: 26, 16
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_phone_ac4
+  rotate: true
+  xy: 201, 517
+  size: 72, 77
+  orig: 72, 88
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_phone_ac5
+  rotate: true
+  xy: 112, 323
+  size: 118, 130
+  orig: 118, 130
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_phone_ac6
+  rotate: true
+  xy: 855, 655
+  size: 26, 59
+  orig: 26, 59
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_sideback_hair_l
+  rotate: true
+  xy: 2, 170
+  size: 151, 231
+  orig: 151, 231
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_sideback_hair_r
+  rotate: true
+  xy: 101, 443
+  size: 66, 250
+  orig: 66, 251
+  offset: 0, 1
+  index: -1
+StreetBunnyCap_sidehair_r
+  rotate: true
+  xy: 416, 627
+  size: 36, 81
+  orig: 36, 81
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_thigh_l1
+  rotate: true
+  xy: 353, 412
+  size: 97, 100
+  orig: 97, 100
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_thigh_l2
+  rotate: true
+  xy: 856, 457
+  size: 78, 81
+  orig: 78, 81
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_thigh_r1
+  rotate: false
+  xy: 556, 392
+  size: 207, 90
+  orig: 207, 90
+  offset: 0, 0
+  index: -1
+StreetBunnyCap_thigh_r2
+  rotate: true
+  xy: 932, 537
+  size: 63, 89
+  orig: 63, 89
+  offset: 0, 0
+  index: -1
+backpants_left
+  rotate: false
+  xy: 455, 400
+  size: 99, 97
+  orig: 99, 97
+  offset: 0, 0
+  index: -1
+backpants_rihgt
+  rotate: true
+  xy: 115, 525
+  size: 65, 84
+  orig: 65, 84
+  offset: 0, 0
+  index: -1
+body_neck
+  rotate: true
+  xy: 866, 553
+  size: 54, 64
+  orig: 54, 64
+  offset: 0, 0
+  index: -1
+brow_left
+  rotate: false
+  xy: 109, 675
+  size: 32, 6
+  orig: 32, 6
+  offset: 0, 0
+  index: -1
+brow_right
+  rotate: false
+  xy: 190, 673
+  size: 25, 8
+  orig: 25, 8
+  offset: 0, 0
+  index: -1
+close_eye_left
+  rotate: false
+  xy: 246, 672
+  size: 36, 9
+  orig: 36, 9
+  offset: 0, 0
+  index: -1
+close_eye_right
+  rotate: false
+  xy: 217, 673
+  size: 27, 8
+  orig: 27, 8
+  offset: 0, 0
+  index: -1
+ear
+  rotate: true
+  xy: 819, 656
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+elbow_right
+  rotate: false
+  xy: 619, 621
+  size: 108, 38
+  orig: 108, 38
+  offset: 0, 0
+  index: -1
+elbow_right02
+  rotate: false
+  xy: 304, 634
+  size: 64, 35
+  orig: 64, 35
+  offset: 0, 0
+  index: -1
+eye_left
+  rotate: true
+  xy: 657, 661
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+eye_right
+  rotate: true
+  xy: 505, 664
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+eye_shadow
+  rotate: false
+  xy: 360, 671
+  size: 45, 10
+  orig: 46, 11
+  offset: 1, 0
+  index: -1
+eyebrow_down_left
+  rotate: false
+  xy: 143, 675
+  size: 20, 6
+  orig: 20, 6
+  offset: 0, 0
+  index: -1
+eyebrow_down_right
+  rotate: false
+  xy: 165, 675
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1
+eyebrow_up_left
+  rotate: false
+  xy: 528, 663
+  size: 41, 18
+  orig: 41, 19
+  offset: 0, 0
+  index: -1
+eyebrow_up_right
+  rotate: false
+  xy: 477, 665
+  size: 26, 16
+  orig: 27, 16
+  offset: 1, 0
+  index: -1
+face
+  rotate: true
+  xy: 653, 219
+  size: 142, 154
+  orig: 144, 154
+  offset: 0, 0
+  index: -1
+face_shadow
+  rotate: false
+  xy: 2, 466
+  size: 97, 73
+  orig: 97, 73
+  offset: 0, 0
+  index: -1
+fronthair_left
+  rotate: true
+  xy: 795, 613
+  size: 40, 103
+  orig: 40, 103
+  offset: 0, 0
+  index: -1
+fronthair_main
+  rotate: true
+  xy: 612, 567
+  size: 52, 104
+  orig: 53, 105
+  offset: 0, 1
+  index: -1
+fronthair_right
+  rotate: true
+  xy: 2, 336
+  size: 105, 108
+  orig: 106, 108
+  offset: 0, 0
+  index: -1
+guitar_30
+  rotate: false
+  xy: 462, 2
+  size: 502, 190
+  orig: 502, 190
+  offset: 0, 0
+  index: -1
+hand_right
+  rotate: false
+  xy: 788, 559
+  size: 76, 52
+  orig: 76, 53
+  offset: 0, 0
+  index: -1
+hand_right_02
+  rotate: false
+  xy: 480, 572
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1
+hand_right_03
+  rotate: true
+  xy: 370, 576
+  size: 49, 51
+  orig: 49, 51
+  offset: 0, 0
+  index: -1
+hand_right_04
+  rotate: false
+  xy: 234, 591
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+hand_right_05
+  rotate: true
+  xy: 944, 602
+  size: 42, 55
+  orig: 42, 55
+  offset: 0, 0
+  index: -1
+hand_right_06
+  rotate: true
+  xy: 554, 570
+  size: 52, 56
+  orig: 52, 56
+  offset: 0, 0
+  index: -1
+hand_right_07
+  rotate: false
+  xy: 2, 599
+  size: 62, 42
+  orig: 62, 42
+  offset: 0, 0
+  index: -1
+hand_right_08
+  rotate: true
+  xy: 177, 592
+  size: 45, 55
+  orig: 45, 55
+  offset: 0, 0
+  index: -1
+happy_eye
+  rotate: false
+  xy: 284, 672
+  size: 35, 9
+  orig: 35, 10
+  offset: 0, 1
+  index: -1
+happy_eye2
+  rotate: false
+  xy: 321, 672
+  size: 23, 9
+  orig: 23, 9
+  offset: 0, 0
+  index: -1
+happy_mouse
+  rotate: false
+  xy: 407, 671
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+happy_mouse2
+  rotate: false
+  xy: 60, 676
+  size: 23, 5
+  orig: 23, 5
+  offset: 0, 0
+  index: -1
+happy_mouse2-1
+  rotate: false
+  xy: 85, 676
+  size: 22, 5
+  orig: 23, 5
+  offset: 1, 0
+  index: -1
+happy_mouse3
+  rotate: false
+  xy: 2, 677
+  size: 19, 4
+  orig: 19, 4
+  offset: 0, 0
+  index: -1
+mouse
+  rotate: false
+  xy: 23, 677
+  size: 13, 4
+  orig: 13, 4
+  offset: 0, 0
+  index: -1
+nose
+  rotate: false
+  xy: 181, 675
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+smile_mouse
+  rotate: false
+  xy: 38, 677
+  size: 20, 4
+  orig: 20, 4
+  offset: 0, 0
+  index: -1
+white_eye_left
+  rotate: false
+  xy: 680, 661
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+white_eye_right
+  rotate: false
+  xy: 714, 661
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+
+cha2.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+front/StreetBunnyCap_arm_l
+  rotate: false
+  xy: 298, 109
+  size: 125, 145
+  orig: 125, 145
+  offset: 0, 0
+  index: -1
+front/StreetBunnyCap_bag_l_f
+  rotate: false
+  xy: 250, 92
+  size: 46, 162
+  orig: 46, 162
+  offset: 0, 0
+  index: -1
+front/StreetBunnyCap_cap_f
+  rotate: true
+  xy: 96, 80
+  size: 174, 96
+  orig: 174, 96
+  offset: 0, 0
+  index: -1
+front/StreetBunnyCap_collar_l_s
+  rotate: false
+  xy: 135, 5
+  size: 65, 73
+  orig: 65, 73
+  offset: 0, 0
+  index: -1
+front/StreetBunnyCap_elbow_l_b
+  rotate: true
+  xy: 383, 11
+  size: 22, 35
+  orig: 22, 35
+  offset: 0, 0
+  index: -1
+front/StreetBunnyCap_elbow_l_f
+  rotate: false
+  xy: 202, 2
+  size: 118, 83
+  orig: 118, 83
+  offset: 0, 0
+  index: -1
+front/StreetBunnyCap_foot_l
+  rotate: true
+  xy: 442, 12
+  size: 115, 44
+  orig: 115, 44
+  offset: 0, 0
+  index: -1
+front/StreetBunnyCap_leg_l
+  rotate: true
+  xy: 2, 46
+  size: 208, 92
+  orig: 208, 92
+  offset: 0, 0
+  index: -1
+front/StreetBunnyCap_sidehair_l
+  rotate: false
+  xy: 194, 87
+  size: 54, 167
+  orig: 58, 167
+  offset: 4, 0
+  index: -1
+front/elbow_left
+  rotate: true
+  xy: 425, 129
+  size: 125, 63
+  orig: 125, 64
+  offset: 0, 1
+  index: -1
+front/finger_right
+  rotate: true
+  xy: 540, 8
+  size: 47, 38
+  orig: 47, 38
+  offset: 0, 0
+  index: -1
+front/finger_right_02
+  rotate: false
+  xy: 96, 46
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+front/finger_right_03
+  rotate: true
+  xy: 2, 3
+  size: 41, 31
+  orig: 41, 31
+  offset: 0, 0
+  index: -1
+front/finger_right_04
+  rotate: false
+  xy: 83, 5
+  size: 49, 39
+  orig: 49, 39
+  offset: 0, 0
+  index: -1
+front/finger_right_05
+  rotate: true
+  xy: 35, 4
+  size: 40, 46
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+front/finger_right_06
+  rotate: true
+  xy: 560, 139
+  size: 45, 36
+  orig: 45, 36
+  offset: 0, 0
+  index: -1
+front/finger_right_07
+  rotate: false
+  xy: 488, 5
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+front/finger_right_08
+  rotate: true
+  xy: 598, 147
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+front/hand_left
+  rotate: true
+  xy: 322, 16
+  size: 91, 59
+  orig: 93, 60
+  offset: 1, 0
+  index: -1
+front/hand_left_02
+  rotate: true
+  xy: 490, 186
+  size: 68, 61
+  orig: 70, 62
+  offset: 0, 1
+  index: -1
+front/hand_left_03
+  rotate: true
+  xy: 547, 60
+  size: 67, 61
+  orig: 67, 62
+  offset: 0, 1
+  index: -1
+front/hand_left_04
+  rotate: true
+  xy: 611, 187
+  size: 67, 61
+  orig: 67, 61
+  offset: 0, 0
+  index: -1
+front/hand_left_05
+  rotate: false
+  xy: 490, 129
+  size: 68, 55
+  orig: 70, 57
+  offset: 0, 2
+  index: -1
+front/hand_left_06
+  rotate: true
+  xy: 553, 186
+  size: 68, 56
+  orig: 68, 58
+  offset: 0, 2
+  index: -1
+front/hand_left_07
+  rotate: true
+  xy: 383, 35
+  size: 72, 57
+  orig: 72, 59
+  offset: 0, 2
+  index: -1
+front/hand_left_08
+  rotate: true
+  xy: 488, 57
+  size: 70, 57
+  orig: 72, 57
+  offset: 0, 0
+  index: -1
