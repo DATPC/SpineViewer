@@ -180,11 +180,13 @@ export default function App() {
             model?.skeleton.setToSetupPose()
           }}
         >
-          {animationList.map((item) => (
-            <option key={item.name} value={item.name}>
-              {item.name}
-            </option>
-          ))}
+          <option value="none">none</option>
+          {animationList
+            .map((item) => (
+              <option key={item.name} value={item.name}>
+                {item.name}
+              </option>
+            ))}
         </select>
         <select
           onChange={(event) => {
@@ -197,11 +199,13 @@ export default function App() {
             skeleton.setToSetupPose()
           }}
         >
-          {skinList.map((item) => (
-            <option key={item.name} value={item.name}>
-              {item.name}
-            </option>
-          ))}
+          {skinList
+            .filter((item) => item.name != 'body')
+            .map((item) => (
+              <option key={item.name} value={item.name}>
+                {item.name}
+              </option>
+            ))}
         </select>
       </div>
       <canvas ref={canvasRef} className="player" />
